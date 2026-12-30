@@ -31,5 +31,8 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
 # Recovery
 TARGET_RECOVERY_UI_MARGIN_HEIGHT := 103
 
-# Include the proprietary files BoardConfig.
+# The vendor board file adds the pinned CPH2793 bootloader and modem family
+# to A/B OTAs. Keep the installed firmware on the CPH2795 bring-up target.
+ifneq ($(TARGET_PRODUCT),lineage_volkswagen_cph2795)
 include vendor/oneplus/volkswagen/BoardConfigVendor.mk
+endif
