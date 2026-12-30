@@ -5,4 +5,5 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_volkswagen.mk
+    $(LOCAL_DIR)/lineage_volkswagen.mk \
+    $(LOCAL_DIR)/lineage_volkswagen_cph2795.mk
